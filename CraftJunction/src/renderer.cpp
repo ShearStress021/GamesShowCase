@@ -91,8 +91,6 @@ bool Renderer::createInstance(){
 			.ppEnabledLayerNames = requestLayers.data(),
 			.enabledExtensionCount = glfwExtCount,
 			.ppEnabledExtensionNames  = glfwExtensions
-
-
 	};
 
 	if(vkCreateInstance(&createInfo,nullptr,&instance) != VK_SUCCESS){
