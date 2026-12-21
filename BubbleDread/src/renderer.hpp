@@ -63,6 +63,15 @@ class Renderer {
 		// Allocator
 		VmaAllocator vmaAllocator{VK_NULL_HANDLE};
 
+		//swapchain 
+		VkSwapchainKHR swapchain{VK_NULL_HANDLE};
+		std::vector<VkImage> swapchainImages{};
+		std::vector<VkImageView> swapchainImageViews{};
+		std::vector<VkSemaphore> renderCompleteSemaphores{};
+		bool requireSwapchainRecreate{false};
+		uint32_t swapchainWidth{};
+		uint32_t swapchainHeight{};
+
 };
 
 
