@@ -21,18 +21,6 @@ Container::Container() {
 		Pebble{PebbleColor::red},
 		Pebble{PebbleColor::red},
 		Pebble{PebbleColor::red},
-		Pebble{PebbleColor::red},
-		Pebble{PebbleColor::red},
-		Pebble{PebbleColor::red},
-		Pebble{PebbleColor::red},
-		Pebble{PebbleColor::red},
-		Pebble{PebbleColor::red},
-		Pebble{PebbleColor::red},
-		Pebble{PebbleColor::red},
-		Pebble{PebbleColor::red},
-		Pebble{PebbleColor::red},
-		Pebble{PebbleColor::red},
-		Pebble{PebbleColor::red},
 	};
 
 
