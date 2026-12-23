@@ -29,6 +29,6 @@ FetchContent_MakeAvailable(raylib)
 
 
 file(GLOB_RECURSE SOURCES ${PROJECT_SOURCE_DIR}/src/*.cpp)
-add_executable(pebbleSort ${SOURCES})
+add_executable(res ${SOURCES})
 
-target_link_libraries(pebbleSort raylib)
+target_link_libraries(res raylib)
